@@ -91,7 +91,7 @@
 ## beerlee：Steam-Reviews-Enhancer
 作者: [beerlee](https://github.com/beerleexc)
 - [GreasyFork](https://greasyfork.org/zh-CN/scripts/610433)
-- [GitHub](https://github.com/beerleexc/Steam-Reviews-Enhancer)
+- [GitHub](https://github.com/beerleexc/Steam-Text-Editing-Enhancer)
 
 ## marioplus：Steam-Price-Converter
 作者: [marioplus](https://github.com/marioplus)
